@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="sk-SK" datatype="plaintext" original="ModulesQuinceproductsectionAdmin">
+    <body>
+
+      <trans-unit id="quince.psection.name">
+        <source>Quince Product Sections</source>
+        <target>Quince: sekcie produktov</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.description">
+        <source>A "Recommended" row of products under the product list, set up separately for the category, brand, search, best sellers, new products, promotions and supplier pages. Requires Quince Engine.</source>
+        <target>Rad „Odporúčané“ produktov pod zoznamom produktov, nastavený samostatne pre stránky kategórie, značky, vyhľadávania, najpredávanejších produktov, noviniek, akcií a dodávateľa. Vyžaduje modul Quince Engine.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.nav">
+        <source>Product sections</source>
+        <target>Sekcie produktov</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.intro">
+        <source>A row of recommended products under the product list. Where it stands is set by the "Recommended products" item on the %link_open%Product lists%link_close% screen, and what stands in it you set here, separately for every page.</source>
+        <target>Rad odporúčaných produktov pod zoznamom produktov. Kde sa nachádza, určuje položka „Odporúčané produkty“ na obrazovke %link_open%Zoznamy produktov%link_close%, a čo v ňom bude, nastavíte tu, samostatne pre každú stránku.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.save">
+        <source>Save changes</source>
+        <target>Uložiť zmeny</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.saved">
+        <source>Settings saved.</source>
+        <target>Nastavenia boli uložené.</target>
+      </trans-unit>
+
+      <!-- strony z listą produktów -->
+
+      <trans-unit id="quince.psection.page_cat">
+        <source>Category page</source>
+        <target>Stránka kategórie</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_mfr">
+        <source>Brand page</source>
+        <target>Stránka značky</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_search">
+        <source>Search results</source>
+        <target>Výsledky vyhľadávania</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_best">
+        <source>Best sellers page</source>
+        <target>Stránka najpredávanejších produktov</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_new">
+        <source>New products page</source>
+        <target>Stránka noviniek</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_promo">
+        <source>Promotions page</source>
+        <target>Stránka akcií</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_suppl">
+        <source>Supplier page</source>
+        <target>Stránka dodávateľa</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_context">
+        <source>Picks from products on this page, so the row stays on the same subject as the list above it.</source>
+        <target>Vyberá z produktov na tejto stránke, takže rad zostáva pri rovnakej téme ako zoznam nad ním.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_global">
+        <source>This page has no catalogue of its own, so the row picks from the whole shop.</source>
+        <target>Táto stránka nemá vlastný katalóg, preto rad vyberá z celého obchodu.</target>
+      </trans-unit>
+
+      <!-- sposoby doboru -->
+
+      <trans-unit id="quince.psection.alg">
+        <source>How products are picked</source>
+        <target>Ako sa vyberajú produkty</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_bestselling">
+        <source>Best selling</source>
+        <target>Najpredávanejšie</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_newest">
+        <source>Newest</source>
+        <target>Najnovšie</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_random">
+        <source>Random</source>
+        <target>Náhodne</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_price_asc">
+        <source>Cheapest first</source>
+        <target>Od najlacnejších</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_price_desc">
+        <source>Most expensive first</source>
+        <target>Od najdrahších</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_viewed">
+        <source>Recently viewed by the customer</source>
+        <target>Nedávno zobrazené zákazníkom</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_manual">
+        <source>Hand-picked products</source>
+        <target>Ručne vybrané produkty</target>
+      </trans-unit>
+
+      <!-- ustawienia rzędu -->
+
+      <trans-unit id="quince.psection.count">
+        <source>How many products</source>
+        <target>Počet produktov</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.threshold">
+        <source>Show the row from</source>
+        <target>Zobraziť rad od</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.threshold_hint">
+        <source>Below this many products the row does not show at all. 0 means it always shows.</source>
+        <target>Pri menšom počte produktov sa rad vôbec nezobrazí. 0 znamená, že sa zobrazí vždy.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.ids">
+        <source>Product numbers, separated by commas</source>
+        <target>Čísla produktov oddelené čiarkami</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.ids_hint">
+        <source>Products show in the order you type them. The number is in the address of the product page in the catalogue.</source>
+        <target>Produkty sa zobrazia v poradí, v akom ich zadáte. Číslo nájdete v adrese stránky produktu v katalógu.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.exclude">
+        <source>Leave out products already shown on the list above</source>
+        <target>Vynechať produkty, ktoré sú už v zozname vyššie</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.subcats">
+        <source>Also take products from subcategories</source>
+        <target>Brať produkty aj z podkategórií</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.title">
+        <source>Heading above the row</source>
+        <target>Nadpis nad radom</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.title_placeholder">
+        <source>Recommended</source>
+        <target>Odporúčané</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.icon">
+        <source>Icon next to the heading</source>
+        <target>Ikona vedľa nadpisu</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.arrows">
+        <source>Arrows for scrolling the row</source>
+        <target>Šípky na posúvanie radu</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.arrows_hint">
+        <source>On a phone the row is always swiped by finger, arrows show on wide screens only.</source>
+        <target>Na telefóne sa rad vždy posúva prstom, šípky sa zobrazujú iba na širokých obrazovkách.</target>
+      </trans-unit>
+
+      <!-- lista sekcji (kilka rzędów na stronę) -->
+
+      <trans-unit id="quince.psection.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Neplatný bezpečnostný token, skúste to znova.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.intro_sections">
+        <source>Rows of recommended products under the product list. Where they stand is set by the "Recommended products" item on the %link_open%Product lists%link_close% screen, and what stands in them you set here, separately for every page. A page can have more than one row: add another section, each with its own way of picking products, and drag the handle to set their order.</source>
+        <target>Rady odporúčaných produktov pod zoznamom produktov. Kde sa nachádzajú, určuje položka „Odporúčané produkty“ na obrazovke %link_open%Zoznamy produktov%link_close%, a čo v nich bude, nastavíte tu, samostatne pre každú stránku. Stránka môže mať viac radov: pridajte ďalšiu sekciu, každú s vlastným spôsobom výberu produktov, a ich poradie nastavte potiahnutím úchytu.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_context_rows">
+        <source>Picks from products on this page, so the rows stay on the same subject as the list above them.</source>
+        <target>Vyberá z produktov na tejto stránke, takže rady zostávajú pri rovnakej téme ako zoznam nad nimi.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_global_rows">
+        <source>This page has no catalogue of its own, so the rows pick from the whole shop.</source>
+        <target>Táto stránka nemá vlastný katalóg, preto rady vyberajú z celého obchodu.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.add">
+        <source>Add a section</source>
+        <target>Pridať sekciu</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.empty">
+        <source>No sections yet.</source>
+        <target>Zatiaľ žiadne sekcie.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.section">
+        <source>Section</source>
+        <target>Sekcia</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.drag">
+        <source>Drag to reorder</source>
+        <target>Potiahnutím zmeníte poradie</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.settings">
+        <source>Settings</source>
+        <target>Nastavenia</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.remove">
+        <source>Remove</source>
+        <target>Odstrániť</target>
+      </trans-unit>
+
+      <!-- opis sekcji w zwiniętym pasku: „… · 8 produktów” -->
+      <trans-unit id="quince.psection.count_suffix">
+        <source>products</source>
+        <target>produktov</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

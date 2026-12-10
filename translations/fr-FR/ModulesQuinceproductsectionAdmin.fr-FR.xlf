@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="fr-FR" datatype="plaintext" original="ModulesQuinceproductsectionAdmin">
+    <body>
+
+      <trans-unit id="quince.psection.name">
+        <source>Quince Product Sections</source>
+        <target>Quince Product Sections</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.description">
+        <source>A "Recommended" row of products under the product list, set up separately for the category, brand, search, best sellers, new products, promotions and supplier pages. Requires Quince Engine.</source>
+        <target>Une rangée de produits « Recommandés » sous la liste de produits, configurée séparément pour les pages catégorie, marque, recherche, meilleures ventes, nouveaux produits, promotions et fournisseur. Nécessite Quince Engine.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.nav">
+        <source>Product sections</source>
+        <target>Sections produits</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.intro">
+        <source>A row of recommended products under the product list. Where it stands is set by the "Recommended products" item on the %link_open%Product lists%link_close% screen, and what stands in it you set here, separately for every page.</source>
+        <target>Une rangée de produits recommandés sous la liste de produits. Son emplacement est défini par l'élément « Produits recommandés » de l'écran %link_open%Listes de produits%link_close%, et son contenu se règle ici, séparément pour chaque page.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.save">
+        <source>Save changes</source>
+        <target>Enregistrer les modifications</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.saved">
+        <source>Settings saved.</source>
+        <target>Paramètres enregistrés.</target>
+      </trans-unit>
+
+      <!-- strony z listą produktów -->
+
+      <trans-unit id="quince.psection.page_cat">
+        <source>Category page</source>
+        <target>Page catégorie</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_mfr">
+        <source>Brand page</source>
+        <target>Page marque</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_search">
+        <source>Search results</source>
+        <target>Résultats de recherche</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_best">
+        <source>Best sellers page</source>
+        <target>Page des meilleures ventes</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_new">
+        <source>New products page</source>
+        <target>Page des nouveaux produits</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_promo">
+        <source>Promotions page</source>
+        <target>Page des promotions</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_suppl">
+        <source>Supplier page</source>
+        <target>Page fournisseur</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_context">
+        <source>Picks from products on this page, so the row stays on the same subject as the list above it.</source>
+        <target>Choisit parmi les produits de cette page, pour que la rangée reste sur le même sujet que la liste au-dessus.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_global">
+        <source>This page has no catalogue of its own, so the row picks from the whole shop.</source>
+        <target>Cette page n'a pas de catalogue propre, la rangée choisit donc parmi toute la boutique.</target>
+      </trans-unit>
+
+      <!-- sposoby doboru -->
+
+      <trans-unit id="quince.psection.alg">
+        <source>How products are picked</source>
+        <target>Mode de sélection des produits</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_bestselling">
+        <source>Best selling</source>
+        <target>Meilleures ventes</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_newest">
+        <source>Newest</source>
+        <target>Les plus récents</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_random">
+        <source>Random</source>
+        <target>Aléatoire</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_price_asc">
+        <source>Cheapest first</source>
+        <target>Les moins chers d'abord</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_price_desc">
+        <source>Most expensive first</source>
+        <target>Les plus chers d'abord</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_viewed">
+        <source>Recently viewed by the customer</source>
+        <target>Récemment consultés par le client</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_manual">
+        <source>Hand-picked products</source>
+        <target>Produits choisis à la main</target>
+      </trans-unit>
+
+      <!-- ustawienia rzędu -->
+
+      <trans-unit id="quince.psection.count">
+        <source>How many products</source>
+        <target>Nombre de produits</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.threshold">
+        <source>Show the row from</source>
+        <target>Afficher la rangée à partir de</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.threshold_hint">
+        <source>Below this many products the row does not show at all. 0 means it always shows.</source>
+        <target>En dessous de ce nombre de produits, la rangée ne s'affiche pas du tout. 0 signifie qu'elle s'affiche toujours.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.ids">
+        <source>Product numbers, separated by commas</source>
+        <target>Numéros de produits, séparés par des virgules</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.ids_hint">
+        <source>Products show in the order you type them. The number is in the address of the product page in the catalogue.</source>
+        <target>Les produits s'affichent dans l'ordre où vous les saisissez. Le numéro figure dans l'adresse de la page produit dans le catalogue.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.exclude">
+        <source>Leave out products already shown on the list above</source>
+        <target>Exclure les produits déjà affichés dans la liste au-dessus</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.subcats">
+        <source>Also take products from subcategories</source>
+        <target>Prendre aussi les produits des sous-catégories</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.title">
+        <source>Heading above the row</source>
+        <target>Titre au-dessus de la rangée</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.title_placeholder">
+        <source>Recommended</source>
+        <target>Recommandés</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.icon">
+        <source>Icon next to the heading</source>
+        <target>Icône à côté du titre</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.arrows">
+        <source>Arrows for scrolling the row</source>
+        <target>Flèches pour faire défiler la rangée</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.arrows_hint">
+        <source>On a phone the row is always swiped by finger, arrows show on wide screens only.</source>
+        <target>Sur téléphone, la rangée défile toujours au doigt ; les flèches s'affichent uniquement sur les grands écrans.</target>
+      </trans-unit>
+
+      <!-- lista sekcji (kilka rzędów na stronę) -->
+
+      <trans-unit id="quince.psection.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Jeton de sécurité non valide, veuillez réessayer.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.intro_sections">
+        <source>Rows of recommended products under the product list. Where they stand is set by the "Recommended products" item on the %link_open%Product lists%link_close% screen, and what stands in them you set here, separately for every page. A page can have more than one row: add another section, each with its own way of picking products, and drag the handle to set their order.</source>
+        <target>Des rangées de produits recommandés sous la liste de produits. Leur emplacement est défini par l'élément « Produits recommandés » de l'écran %link_open%Listes de produits%link_close%, et leur contenu se règle ici, séparément pour chaque page. Une page peut avoir plusieurs rangées : ajoutez une autre section, chacune avec son propre mode de sélection des produits, et faites glisser la poignée pour définir leur ordre.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_context_rows">
+        <source>Picks from products on this page, so the rows stay on the same subject as the list above them.</source>
+        <target>Choisit parmi les produits de cette page, pour que les rangées restent sur le même sujet que la liste au-dessus.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_global_rows">
+        <source>This page has no catalogue of its own, so the rows pick from the whole shop.</source>
+        <target>Cette page n'a pas de catalogue propre, les rangées choisissent donc parmi toute la boutique.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.add">
+        <source>Add a section</source>
+        <target>Ajouter une section</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.empty">
+        <source>No sections yet.</source>
+        <target>Aucune section pour l'instant.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.section">
+        <source>Section</source>
+        <target>Section</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.drag">
+        <source>Drag to reorder</source>
+        <target>Faire glisser pour réorganiser</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.settings">
+        <source>Settings</source>
+        <target>Paramètres</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.remove">
+        <source>Remove</source>
+        <target>Supprimer</target>
+      </trans-unit>
+
+      <!-- opis sekcji w zwiniętym pasku: „… · 8 produktów” -->
+      <trans-unit id="quince.psection.count_suffix">
+        <source>products</source>
+        <target>produits</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
