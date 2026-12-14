@@ -56,7 +56,7 @@ class SettingsController extends QuinceController
                     'countMin' => SectionSettings::COUNT_MIN,
                     'countMax' => SectionSettings::COUNT_MAX,
                 ],
-                'layoutTitle' => 'Product sections',
+                'layoutTitle' => $this->trans('Product sections', self::DOMENA),
                 'layoutTitleDomain' => self::DOMENA,
                 'quinceRoute' => 'quince_product_section_settings',
                 'quinceNavRoute' => 'quince_product_section_settings',

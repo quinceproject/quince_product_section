@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lv-LV" datatype="plaintext" original="ModulesQuinceproductsectionAdmin">
+    <body>
+
+      <trans-unit id="quince.psection.name">
+        <source>Quince Product Sections</source>
+        <target>Quince produktu sadaļas</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.description">
+        <source>A "Recommended" row of products under the product list, set up separately for the category, brand, search, best sellers, new products, promotions and supplier pages. Requires Quince Engine.</source>
+        <target>Rinda “Ieteicamie” ar produktiem zem produktu saraksta, kas atsevišķi iestatāma kategorijas, zīmola, meklēšanas, pārdotāko produktu, jauno produktu, akciju un piegādātāja lapām. Nepieciešams Quince Engine.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.nav">
+        <source>Product sections</source>
+        <target>Produktu sadaļas</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.intro">
+        <source>A row of recommended products under the product list. Where it stands is set by the "Recommended products" item on the %link_open%Product lists%link_close% screen, and what stands in it you set here, separately for every page.</source>
+        <target>Ieteicamo produktu rinda zem produktu saraksta. Tās vietu nosaka elements “Ieteicamie produkti” ekrānā %link_open%Produktu saraksti%link_close%, bet to, kas tajā redzams, iestatāt šeit, atsevišķi katrai lapai.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.save">
+        <source>Save changes</source>
+        <target>Saglabāt izmaiņas</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.saved">
+        <source>Settings saved.</source>
+        <target>Iestatījumi saglabāti.</target>
+      </trans-unit>
+
+      <!-- strony z listą produktów -->
+
+      <trans-unit id="quince.psection.page_cat">
+        <source>Category page</source>
+        <target>Kategorijas lapa</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_mfr">
+        <source>Brand page</source>
+        <target>Zīmola lapa</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_search">
+        <source>Search results</source>
+        <target>Meklēšanas rezultāti</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_best">
+        <source>Best sellers page</source>
+        <target>Pārdotāko produktu lapa</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_new">
+        <source>New products page</source>
+        <target>Jauno produktu lapa</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_promo">
+        <source>Promotions page</source>
+        <target>Akciju lapa</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.page_suppl">
+        <source>Supplier page</source>
+        <target>Piegādātāja lapa</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_context">
+        <source>Picks from products on this page, so the row stays on the same subject as the list above it.</source>
+        <target>Izvēlas no šīs lapas produktiem, lai rinda atbilstu tai pašai tēmai kā saraksts virs tās.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_global">
+        <source>This page has no catalogue of its own, so the row picks from the whole shop.</source>
+        <target>Šai lapai nav sava kataloga, tāpēc rinda izvēlas no visa veikala.</target>
+      </trans-unit>
+
+      <!-- sposoby doboru -->
+
+      <trans-unit id="quince.psection.alg">
+        <source>How products are picked</source>
+        <target>Kā tiek izvēlēti produkti</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_bestselling">
+        <source>Best selling</source>
+        <target>Pārdotākie</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_newest">
+        <source>Newest</source>
+        <target>Jaunākie</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_random">
+        <source>Random</source>
+        <target>Nejauši</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_price_asc">
+        <source>Cheapest first</source>
+        <target>No lētākajiem</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_price_desc">
+        <source>Most expensive first</source>
+        <target>No dārgākajiem</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_viewed">
+        <source>Recently viewed by the customer</source>
+        <target>Klienta nesen skatītie</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.alg_manual">
+        <source>Hand-picked products</source>
+        <target>Norādītie produkti</target>
+      </trans-unit>
+
+      <!-- ustawienia rzędu -->
+
+      <trans-unit id="quince.psection.count">
+        <source>How many products</source>
+        <target>Cik produktu</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.threshold">
+        <source>Show the row from</source>
+        <target>Rādīt rindu no</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.threshold_hint">
+        <source>Below this many products the row does not show at all. 0 means it always shows.</source>
+        <target>Ja produktu ir mazāk par šo skaitu, rinda netiek rādīta vispār. 0 nozīmē, ka tā tiek rādīta vienmēr.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.ids">
+        <source>Product numbers, separated by commas</source>
+        <target>Produktu numuri, atdalīti ar komatiem</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.ids_hint">
+        <source>Products show in the order you type them. The number is in the address of the product page in the catalogue.</source>
+        <target>Produkti tiek rādīti tādā secībā, kādā tos ierakstāt. Numurs ir redzams produkta lapas adresē katalogā.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.exclude">
+        <source>Leave out products already shown on the list above</source>
+        <target>Izlaist produktus, kas jau parādīti sarakstā augstāk</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.subcats">
+        <source>Also take products from subcategories</source>
+        <target>Ņemt produktus arī no apakškategorijām</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.title">
+        <source>Heading above the row</source>
+        <target>Virsraksts virs rindas</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.title_placeholder">
+        <source>Recommended</source>
+        <target>Ieteicamie</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.icon">
+        <source>Icon next to the heading</source>
+        <target>Ikona pie virsraksta</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.arrows">
+        <source>Arrows for scrolling the row</source>
+        <target>Bultiņas rindas ritināšanai</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.arrows_hint">
+        <source>On a phone the row is always swiped by finger, arrows show on wide screens only.</source>
+        <target>Tālrunī rindu vienmēr pārvelk ar pirkstu, bultiņas tiek rādītas tikai platos ekrānos.</target>
+      </trans-unit>
+
+      <!-- lista sekcji (kilka rzędów na stronę) -->
+
+      <trans-unit id="quince.psection.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Nederīgs drošības marķieris, lūdzu, mēģiniet vēlreiz.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.intro_sections">
+        <source>Rows of recommended products under the product list. Where they stand is set by the "Recommended products" item on the %link_open%Product lists%link_close% screen, and what stands in them you set here, separately for every page. A page can have more than one row: add another section, each with its own way of picking products, and drag the handle to set their order.</source>
+        <target>Ieteicamo produktu rindas zem produktu saraksta. To vietu nosaka elements “Ieteicamie produkti” ekrānā %link_open%Produktu saraksti%link_close%, bet to, kas tajās redzams, iestatāt šeit, atsevišķi katrai lapai. Lapā var būt vairāk nekā viena rinda: pievienojiet vēl vienu sadaļu, katru ar savu produktu izvēles veidu, un velciet turi, lai iestatītu to secību.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_context_rows">
+        <source>Picks from products on this page, so the rows stay on the same subject as the list above them.</source>
+        <target>Izvēlas no šīs lapas produktiem, lai rindas atbilstu tai pašai tēmai kā saraksts virs tām.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.note_global_rows">
+        <source>This page has no catalogue of its own, so the rows pick from the whole shop.</source>
+        <target>Šai lapai nav sava kataloga, tāpēc rindas izvēlas no visa veikala.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.add">
+        <source>Add a section</source>
+        <target>Pievienot sadaļu</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.empty">
+        <source>No sections yet.</source>
+        <target>Vēl nav nevienas sadaļas.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.section">
+        <source>Section</source>
+        <target>Sadaļa</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.drag">
+        <source>Drag to reorder</source>
+        <target>Velciet, lai mainītu secību</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.settings">
+        <source>Settings</source>
+        <target>Iestatījumi</target>
+      </trans-unit>
+
+      <trans-unit id="quince.psection.remove">
+        <source>Remove</source>
+        <target>Noņemt</target>
+      </trans-unit>
+
+      <!-- opis sekcji w zwiniętym pasku: „… · 8 produktów” -->
+      <trans-unit id="quince.psection.count_suffix">
+        <source>products</source>
+        <target>produkti</target>
+      </trans-unit>
+
+      <!-- Lista „Algorytm” w ustawieniach sekcji -->
+      <trans-unit id="quince.psection.algo_searched">
+        <source>Most searched</source>
+        <target>Visvairāk meklētie</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

@@ -242,6 +242,12 @@
         <target>produits</target>
       </trans-unit>
 
+      <!-- Lista „Algorytm” w ustawieniach sekcji -->
+      <trans-unit id="quince.psection.algo_searched">
+        <source>Most searched</source>
+        <target>Les plus recherchés</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>
